@@ -1,0 +1,589 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Ailen Ramirez — diseño de marca, UX/UI y dirección de arte. Buenos Aires.">
+<meta property="og:title" content="Ailen Ramirez — Portfolio de diseño">
+<meta property="og:description" content="Marcas e interfaces con un porqué.">
+<meta property="og:image" content="img/mate_paquete.jpg">
+<title>Portfolio de Ailen Ramirez</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..700&family=Fraunces:opsz,wght,SOFT,WONK@9..144,400..900,0..100,0..1&family=JetBrains+Mono:wght@500;700&family=Big+Shoulders+Display:wght@800&family=Bricolage+Grotesque:wght@500;700&family=DM+Mono:wght@500&display=swap">
+<style>
+:root{
+  --paper:#e7e6e1;
+  --cream:#f4f1e9;
+  --red:#e0261b;
+  --red-2:#b8180f;
+  --pink:#ff9fc8;
+  --blue:#2233e6;
+  --white:#fbfaf6;
+  --celeste:#9ecbee;
+  --greek:#0b4fa8;
+  --ink:#141313;
+  --muted:#5f5b55;
+  --line:rgba(20,19,19,.85);
+  --sans:"Archivo","Helvetica Neue",Arial,sans-serif;
+  --serif:"Bodoni Moda","Didot","Bodoni 72",Georgia,serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--paper) url(img/paper.jpg) repeat;background-size:700px;color:var(--ink);font:400 16px/1.55 var(--sans);overflow-x:hidden}
+a{color:inherit}
+img{display:block;max-width:100%;height:auto}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+h1,h2,h3{margin:0;font-family:var(--sans);text-wrap:balance}
+em.s{font-family:var(--serif);font-style:italic;font-weight:400;text-transform:none;letter-spacing:-.01em}
+.wrap{max-width:1320px;margin-inline:auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+.lab{font:600 11px/1.35 var(--sans);letter-spacing:.12em;text-transform:uppercase}
+.caps{font-weight:800;text-transform:uppercase;letter-spacing:-.045em;line-height:.88}
+.btn{font:700 11.5px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;padding:15px 20px;text-decoration:none;display:inline-flex;gap:10px;align-items:center;border:1.5px solid currentColor;cursor:pointer;background:transparent;color:inherit}
+.btn.fill{background:var(--red);border-color:var(--red);color:var(--cream)}
+.btn:hover{background:var(--ink);border-color:var(--ink);color:var(--cream)}
+.ulink{font:700 11.5px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;text-decoration:none;border-bottom:1.5px solid currentColor;padding-bottom:5px}
+.ulink:hover{color:var(--red)}
+.red{background:var(--red);color:var(--cream)}
+.black{background:var(--ink);color:var(--cream)}
+.blue{background:var(--blue);color:var(--cream)}
+.whitep{background:var(--white) url(img/paper-thick.jpg);background-size:600px}
+.celeste{background:var(--celeste) url(img/paper-celeste.jpg);background-size:600px;color:var(--ink)}
+body::after{content:"";position:fixed;inset:0;background:url(img/grain.png);background-size:256px;mix-blend-mode:overlay;opacity:.38;pointer-events:none;z-index:50}
+.red,.black,.blue{position:relative}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0;list-style:none}
+.tag{font:600 11px/1 var(--sans);letter-spacing:.05em;text-transform:uppercase;padding:6px 9px;border:1.5px solid transparent;white-space:nowrap}
+.t-brand{background:var(--red);color:#fff}
+.t-ux{background:var(--greek);color:#fff}
+.t-web{border-color:var(--ink);color:var(--ink)}
+.t-ecom{background:var(--celeste);color:var(--ink)}
+.t-pack{background:var(--pink);color:var(--ink)}
+.t-graf{background:var(--ink);color:#fff}
+.t-redes{border-color:var(--red);color:var(--red)}
+.t-arte{border-color:var(--greek);color:var(--greek)}
+.c-tags{margin-top:18px}
+.hair{border:0;border-top:1px solid currentColor;opacity:.55;margin:0}
+
+.nav .wrap{display:grid;grid-template-columns:1fr 1fr auto 1fr 1fr;align-items:center;padding-block:18px;gap:12px}
+.nav a{text-decoration:none}
+.nav a.u{border-bottom:1.5px solid currentColor;padding-bottom:3px;justify-self:start}
+.nav .c{justify-self:center;white-space:nowrap}
+.nav .brand{font:800 clamp(1rem,1.6vw,1.35rem)/1 var(--sans);letter-spacing:-.02em;text-transform:uppercase}
+.nav a.r{justify-self:end}
+.nav a:hover{color:var(--red)}
+
+.hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:48px;padding-block:28px 64px;align-items:stretch}
+.hero-l{display:flex;flex-direction:column;min-width:0}
+.hero .me{margin:0;font:400 italic clamp(2rem,3.6vw,3.4rem)/1 var(--serif);letter-spacing:-.02em;display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px}
+.hero .me .lab{font-style:normal}
+.hero h1{font-size:clamp(2.5rem,5.4vw,5.4rem);margin-top:26px}
+.hero h1 em.s{color:var(--red);display:block;font-size:.92em;line-height:1}
+.hero p.lede{font-size:clamp(1.05rem,1.4vw,1.2rem);max-width:40ch;margin:28px 0 0}
+.hero .ctas{display:flex;gap:26px;align-items:center;flex-wrap:wrap;margin-top:30px}
+.hero-foot{margin-top:auto;padding-top:44px}
+.hero-foot div{display:flex;justify-content:space-between;gap:12px;margin-top:12px}
+
+.collage{position:relative;min-height:560px;min-width:0;overflow:hidden}
+.collage .mtn{position:absolute;left:-12%;width:124%;max-width:none;bottom:-2%;filter:contrast(1.18) brightness(.96)}
+.collage .sheet{position:absolute;left:10%;right:8%;top:9%;height:58%;background:var(--celeste) url(img/paper-celeste.jpg);background-size:420px;transform:rotate(3.5deg);box-shadow:0 18px 30px -20px rgba(0,0,0,.45)}
+.card{position:absolute;left:5%;right:4%;top:17%;aspect-ratio:1.42;background:var(--red) url(img/paper-thick.jpg);background-size:420px;background-blend-mode:multiply;color:var(--cream);transform:rotate(-4deg);box-shadow:0 26px 40px -22px rgba(0,0,0,.6);padding:4.5% 5%;display:flex;flex-direction:column;container-type:inline-size}
+.card .spread{display:flex;justify-content:space-between;font:600 2.1cqi/1 var(--sans);letter-spacing:.1em;text-transform:uppercase}
+.card .word{margin:auto 0;font-family:var(--serif);font-weight:400;font-size:21cqi;line-height:.8;letter-spacing:-.03em;display:flex;align-items:baseline}
+.card .word i{font-style:italic;font-size:1.42em;line-height:.5;margin:0 -.04em 0 -.02em;transform:translateY(.06em)}
+.card .bot{display:flex;justify-content:space-between;align-items:flex-end;gap:4cqi}
+.card .bot p{margin:0;font:500 2.3cqi/1.35 var(--sans);max-width:42cqi}
+.card .year{font:800 7.4cqi/.82 var(--sans);letter-spacing:-.05em;text-align:right}
+.card .year span{display:block;margin-left:3.6cqi}
+
+.strip .wrap{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;gap:20px;align-items:center;padding-block:14px}
+.strip .lab:nth-child(3){text-align:center}
+.strip .lab:last-child{text-align:right}
+.dots{display:flex;gap:6px}
+.dots i{width:9px;height:9px;border-radius:50%;background:var(--pink)}
+
+.about .wrap{padding-block:72px 84px}
+.about h2{font-size:clamp(2.6rem,6.2vw,6rem);margin:26px 0 56px}
+.about h2 em.s{display:block;color:var(--pink)}
+.tri{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px;align-items:start}
+.tri p{margin:0 0 12px;max-width:38ch}
+.tri .thumb{width:44%;margin-bottom:16px;box-shadow:0 14px 24px -16px rgba(0,0,0,.6)}
+.tri ul{list-style:none;margin:18px 0 0;padding:0}
+.tri li{padding:7px 0;border-top:1px solid rgba(244,241,233,.4)}
+.big-img{position:relative;margin-top:64px;display:grid;grid-template-columns:minmax(0,3fr) minmax(0,1fr);align-items:end}
+.big-img img{width:100%;filter:contrast(1.15);box-shadow:0 20px 40px -24px rgba(0,0,0,.6)}
+.quote{background:var(--pink) url(img/paper-thick.jpg);background-size:420px;background-blend-mode:multiply;color:var(--ink);padding:28px 26px;margin-left:-60px;position:relative;z-index:1}
+.quote h3{font-size:clamp(1.6rem,2.8vw,2.5rem)}
+.quote h3 em.s{display:block}
+.quote p{margin:12px 0 0;color:var(--ink);font-size:14px}
+.hello{display:grid;grid-template-columns:1fr 3fr;gap:40px;margin-top:64px;padding-top:24px;border-top:1px solid rgba(244,241,233,.5)}
+.hello p{margin:0 0 10px;font-size:clamp(1.1rem,1.7vw,1.35rem);max-width:58ch}
+
+.works .wrap{padding-block:84px 96px}
+.sec-top{display:grid;grid-template-columns:1fr 1.25fr;gap:40px;margin-bottom:52px;align-items:start}
+.sec-top h2{font-size:clamp(2.6rem,6vw,5.8rem);color:var(--red)}
+.sec-top p{max-width:46ch;margin:18px 0 22px}
+.grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:40px 22px}
+.work{text-decoration:none;display:flex;flex-direction:column;gap:14px;min-width:0;grid-column:span 2}
+.work.lg{grid-column:span 3}
+.tile{position:relative;aspect-ratio:4/5;overflow:hidden;background:var(--g,#222);color:var(--fg,#fff);box-shadow:0 22px 40px -26px rgba(0,0,0,.6);display:grid;place-items:center;isolation:isolate}
+.tile .full{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.tile .ph{width:46%;background:#111;border-radius:22px;padding:6px;box-shadow:0 26px 40px -18px rgba(0,0,0,.55);transition:transform .6s ease;position:relative;z-index:1;transform:translateY(-10%)}
+.work.lg .tile .ph{width:38%}
+.tile .ph img{border-radius:17px;aspect-ratio:390/800;object-fit:cover;object-position:top;width:100%}
+.work:hover .tile .ph{transform:translateY(calc(-10% - 8px)) rotate(-1.5deg)}
+.work:hover .tile .full{transform:scale(1.03)}
+.tile .tl,.tile .tr{position:absolute;top:16px;z-index:2;font:700 11px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase}
+.tile .tl{left:16px;border:1.5px solid currentColor;padding:5px 6px}
+.tile .tr{right:16px;text-align:right}
+.tile .big{position:absolute;left:16px;right:16px;bottom:14px;z-index:2;font:800 clamp(1.6rem,3vw,2.6rem)/.88 var(--sans);text-transform:uppercase;letter-spacing:-.045em}
+.tile .big em{font-family:var(--serif);font-style:italic;font-weight:400;text-transform:none;letter-spacing:-.01em;display:block;font-size:.62em;margin-top:6px}
+.tile .shade{position:absolute;inset:auto 0 0 0;height:45%;background:linear-gradient(transparent,rgba(0,0,0,.55));z-index:1}
+.wmeta{display:flex;align-items:baseline;gap:12px}
+.wmeta h3{font-size:clamp(1rem,1.5vw,1.2rem);font-weight:800;text-transform:uppercase;letter-spacing:-.02em;color:var(--red)}
+.wmeta .k{margin-left:auto;color:var(--muted)}
+.work:hover h3{text-decoration:underline;text-underline-offset:4px}
+
+.services .wrap{padding-block:80px 88px;position:relative}
+.svc-head{display:grid;grid-template-columns:1fr 1.25fr;gap:40px;align-items:end}
+.outline{font:900 clamp(4.2rem,13vw,12.5rem)/.8 var(--sans);letter-spacing:-.05em;color:transparent;-webkit-text-stroke:1.5px var(--red);text-transform:uppercase;margin:0}
+.svc-head h2{font-size:clamp(2.4rem,5.2vw,4.8rem)}
+.svc-head h2 em.s{display:block;color:var(--pink)}
+.deco{display:flex;gap:22px;align-items:center;margin:36px 0 18px}
+.hatch{width:80px;height:34px;background:repeating-linear-gradient(-45deg,var(--red) 0 1.5px,transparent 1.5px 8px)}
+.svc{list-style:none;margin:0;padding:0;border-top:1px solid rgba(244,241,233,.55)}
+.svc li{display:grid;grid-template-columns:60px minmax(0,1.3fr) minmax(0,1fr);gap:20px;padding:22px 0;border-bottom:1px solid rgba(244,241,233,.55);align-items:center}
+.svc h3{font-size:clamp(1.5rem,3.3vw,2.9rem);font-weight:800;text-transform:uppercase;letter-spacing:-.04em;line-height:.95}
+.svc p{margin:0;color:#cfcac2;max-width:44ch}
+.also{margin-top:22px;color:#a9a49c;display:flex;flex-wrap:wrap;gap:10px 24px;align-items:center}
+.devlink{color:var(--cream);background:var(--greek);padding:8px 12px;text-decoration:none}
+.devlink:hover{background:var(--red)}
+
+.process .wrap{padding-block:84px 96px}
+.process h2{font-size:clamp(2.4rem,5.6vw,5.4rem);text-align:center}
+.process h2 em.s{display:block;color:var(--greek)}
+.proc-img{position:relative;margin-top:48px}
+.proc-img img{width:100%;filter:contrast(1.15)}
+.proc-card{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:var(--white) url(img/paper-thick.jpg);background-size:420px;color:var(--ink);padding:30px 30px 26px;width:min(420px,86%);box-shadow:0 22px 40px -20px rgba(0,0,0,.6)}
+.proc-card div+div{margin-top:18px}
+.proc-card h3{font-size:16px;font-weight:800;text-transform:uppercase;letter-spacing:-.01em}
+.proc-card p{margin:6px 0 0;font-size:14px;color:var(--ink)}
+.proc-card h3{color:var(--greek)}
+
+.faq .wrap{display:grid;grid-template-columns:1fr 1.6fr;gap:48px;padding-block:84px 96px}
+.faq h2{font-size:clamp(2.6rem,5.6vw,5.4rem);color:var(--red);margin-top:18px}
+.faq details{border-top:1px solid var(--line)}
+.faq details:last-child{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;padding:20px 0;font:800 14px/1.3 var(--sans);letter-spacing:.02em;text-transform:uppercase;color:var(--red);display:flex;gap:14px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::before{content:"▸";transition:transform .2s}
+.faq details[open] summary::before{transform:rotate(90deg)}
+.faq details p{margin:0 0 20px 26px;max-width:58ch}
+
+.cta .wrap{padding-block:56px 32px}
+.cta-top{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.cta-top p{margin:0;font-size:14px}
+.cta h2{font-size:clamp(3rem,14.5vw,15rem);margin:56px 0 36px;color:var(--cream)}
+.cta h2 em.s{color:var(--pink);font-size:.5em;display:block;letter-spacing:-.02em;line-height:1.1}
+.cta-links{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid rgba(244,241,233,.55)}
+.cta-links a{padding:16px 0;text-decoration:none;display:flex;justify-content:space-between;border-bottom:1px solid rgba(244,241,233,.55)}
+.cta-links a+a{padding-left:16px;border-left:1px solid rgba(244,241,233,.55)}
+.cta-links a span:first-child{padding-right:16px}
+.cta-links a:hover{color:var(--pink)}
+.contact-big{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin:-8px 0 40px}
+.contact-big div{display:flex;flex-direction:column;align-items:flex-start;gap:10px;min-width:0;border-top:1px solid rgba(255,255,255,.55);padding-top:14px}
+.cbig{font:800 clamp(1.5rem,3.4vw,3rem)/1 var(--sans);letter-spacing:-.035em;text-decoration:none;overflow-wrap:anywhere;max-width:100%}
+a.cbig:hover{color:var(--pink)}
+.copy{background:transparent;color:inherit;border:1.5px solid currentColor;padding:8px 10px;cursor:pointer}
+.copy:hover{background:var(--cream);color:var(--red)}
+.foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:56px;font-size:12px;color:#ffd9e6}
+
+#case[hidden],#home[hidden]{display:none!important}
+.c-head .wrap{padding-block:28px 40px}
+.back{display:inline-block;margin-bottom:34px}
+.c-title{display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:end}
+.c-title h1{font-size:clamp(2.4rem,10vw,9.5rem);color:var(--red)}
+.c-title p{margin:0;font-size:clamp(1.05rem,1.5vw,1.25rem);max-width:42ch}
+.c-meta{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:44px;padding-top:16px;border-top:1px solid var(--line)}
+.c-meta b{display:block;font-weight:500;margin-top:6px;font-size:14.5px}
+.c-hero{margin-top:36px}
+.frame{background:var(--cream);box-shadow:0 22px 44px -26px rgba(0,0,0,.6)}
+.frame .bar{display:flex;gap:6px;align-items:center;padding:9px 12px;border-bottom:1px solid rgba(20,19,19,.15)}
+.frame .bar i{width:9px;height:9px;border-radius:50%;background:#cfcbc3}
+.frame .bar span{margin-left:10px;font-size:11.5px;color:var(--muted)}
+.print{box-shadow:0 22px 44px -26px rgba(0,0,0,.6)}
+.c-note{margin-top:20px;padding:14px 16px;border-left:3px solid var(--red);background:rgba(244,241,233,.7);max-width:70ch;font-size:15px}
+
+.q .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;padding-block:88px}
+.q h2{font-size:clamp(2.2rem,5vw,4.6rem);color:var(--red);margin-top:18px}
+.q p{margin:0 0 14px;max-width:52ch;font-size:17px}
+
+.why .wrap{padding-block:80px 88px}
+.why h2{font-size:clamp(2.2rem,5.4vw,5rem);margin:18px 0 48px}
+.why h2 em.s{color:var(--pink)}
+.why-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
+.why-grid div{border-top:1px solid rgba(244,241,233,.55);padding-top:16px;min-width:0}
+.why-grid h3{font-size:clamp(1.25rem,1.9vw,1.6rem);font-weight:800;letter-spacing:-.03em;line-height:1.05;margin:12px 0 10px}
+.why-grid p{margin:0;font-size:14.5px;color:#ffe3ea}
+
+.sys .wrap{padding-block:84px}
+.sys-grid{display:grid;grid-template-columns:1fr 1.6fr;gap:48px;align-items:start}
+.sys h2{font-size:clamp(2rem,4.2vw,3.8rem);color:var(--ink);margin-top:18px}
+.sys h2 em.s{color:var(--greek)}
+.sys .sw span{color:#22415f}
+.sys .spec{border-color:var(--ink)}
+.sys h2 em.s{display:block}
+.swatches{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:14px}
+.sw{min-width:0}
+.sw i{display:block;aspect-ratio:1.25;box-shadow:inset 0 0 0 1px rgba(0,0,0,.08)}
+.sw b{display:block;margin-top:8px;font-size:13px}
+.sw span{font-size:12.5px;color:var(--muted);line-height:1.35;display:block}
+.specs{margin-top:34px;border-top:1px solid var(--line)}
+.spec{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:20px;padding:18px 0;border-bottom:1px solid var(--line);align-items:center}
+.spec .s{font-size:clamp(1.6rem,3.2vw,2.6rem);line-height:1.05;overflow-wrap:anywhere}
+.spec p{margin:0;font-size:14px}
+.spec p b{display:block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:4px}
+
+.screens .wrap{padding-block:84px}
+.phones{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:40px}
+.phone{min-width:0}
+.phone .ph{background:var(--ink);border-radius:26px;padding:8px;box-shadow:0 22px 40px -24px rgba(0,0,0,.6)}
+.phone img{border-radius:19px;aspect-ratio:390/780;object-fit:cover;object-position:top;width:100%}
+.phone b{display:block;margin-top:14px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--red)}
+.phone p{margin:4px 0 0;font-size:14px}
+
+.gal .wrap{padding-block:0 84px}
+.gal-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:36px}
+.gal-grid figure{margin:0;min-width:0}
+.gal-grid figure.wide{grid-column:1/-1}
+.gal-grid.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+figcaption{font-size:12.5px;color:var(--muted);margin-top:10px}
+
+.steps .wrap{padding-block:0 88px}
+.steps ol{list-style:none;margin:36px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:20px;counter-reset:s}
+.steps li{border-top:2px solid var(--red);padding-top:14px;counter-increment:s;min-width:0}
+.steps li::before{content:"0" counter(s) " /";font:700 11px var(--sans);letter-spacing:.1em;color:var(--red)}
+.steps b{display:block;font-size:17px;font-weight:800;margin:8px 0 6px;text-transform:uppercase;letter-spacing:-.02em}
+.steps p{margin:0;font-size:14px}
+
+.next .wrap{padding-block:56px 64px;display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap}
+.next a.big{text-decoration:none;font-size:clamp(2.6rem,7vw,6.4rem);display:block;margin-top:10px}
+.next a.big:hover{color:var(--pink)}
+
+@media (max-width:980px){
+  .hero .wrap,.sec-top,.svc-head,.faq .wrap,.c-title,.q .wrap,.sys-grid,.hello{grid-template-columns:1fr}
+  .collage{min-height:0;aspect-ratio:1/1}
+  .tri{grid-template-columns:1fr 1fr}
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .work,.work.lg{grid-column:span 1}
+  .work.lg:last-child{grid-column:1/-1}
+  .work.lg:last-child .tile{aspect-ratio:4/3}
+  .why-grid{grid-template-columns:1fr 1fr}
+  .phones{grid-template-columns:1fr 1fr}
+  .steps ol{grid-template-columns:1fr 1fr}
+  .nav .wrap{grid-template-columns:auto 1fr auto}
+  .nav .hide-m{display:none}
+  .strip .wrap{grid-template-columns:1fr auto 1fr}
+  .strip .x{display:none}
+  .big-img{grid-template-columns:1fr}
+  .quote{margin:-40px 20px 0}
+}
+@media (max-width:640px){
+  .contact-big,.tri,.why-grid,.c-meta,.gal-grid,.gal-grid.three,.cta-links{grid-template-columns:1fr}
+  .c-meta{gap:12px}
+  .grid{grid-template-columns:1fr}
+  .work,.work.lg{grid-column:auto}
+  .work.lg:last-child .tile{aspect-ratio:4/5}
+  .svc li{grid-template-columns:36px minmax(0,1fr)}
+  .svc li p{grid-column:2}
+  .steps ol{grid-template-columns:1fr}
+  .strip .wrap{grid-template-columns:1fr}
+  .strip .lab{text-align:left!important}
+  .strip .dots{display:none}
+  .cta-links a+a{padding-left:0;border-left:0}
+  .proc-card{position:relative;left:auto;top:auto;transform:none;width:auto;margin:-30px 12px 0}
+  .spec{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+<style>html,body{margin:0}</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap lab">
+    <a class="u" href="#trabajos">trabajos</a>
+    <a class="u hide-m" href="#estudio">estudio</a>
+    <a class="c brand" href="#inicio">Ailen Ramirez</a>
+    <a class="u r hide-m" href="#servicios">servicios</a>
+    <a class="u r" href="#contacto">contacto</a>
+  </div>
+</header>
+
+<div id="home">
+<section class="hero" id="inicio">
+  <div class="wrap">
+    <div class="hero-l">
+      <p class="me">Ailen Ramirez <span class="lab">diseño de marca e interfaces</span></p>
+      <h1 class="caps">Marcas e interfaces <em class="s">con un porqué.</em></h1>
+      <p class="lede">Identidad visual, diseño UX/UI y dirección de arte. Cada decisión de diseño tiene una razón, y en cada proyecto te la cuento.</p>
+      <div class="ctas"><a class="btn fill" href="#trabajos">ver trabajos</a><a class="ulink" href="#estudio">conocerme</a></div>
+      <div class="hero-foot lab"><hr class="hair"><div><span>identidad / ux·ui / dirección de arte</span><span>vol. 01 — 2026</span></div></div>
+    </div>
+    <div class="collage" aria-hidden="true">
+      <img class="mtn" src="img/mountains.png" width="1600" height="600" alt="">
+      <div class="sheet"></div>
+      <div class="card">
+        <div class="spread"><span>hola</span><span>blender</span><span>este</span><span>es</span><span>mi</span><span>portfolio</span><span>de</span><span>diseño</span></div>
+        <div class="word">port<i>f</i>olio</div>
+        <div class="bot"><p>Una recopilación de mis trabajos de identidad, UX/UI y gráfica. Espero que lo disfruten :)</p><div class="year">20<span>26</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="strip black">
+  <div class="wrap lab">
+    <span>la forma sigue a la idea.</span>
+    <span class="dots x" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+    <span>cada decisión tiene un porqué.</span>
+    <span class="dots x" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+    <span>empecemos algo.</span>
+  </div>
+</div>
+
+<section class="about red" id="estudio">
+  <div class="wrap">
+    <span class="lab">01 / cómo pienso</span>
+    <h2 class="caps">Parte estrategia. Parte instinto. <em class="s">todo con un porqué.</em></h2>
+    <div class="tri">
+      <div><p>Soy Ailen Ramirez, diseñadora. Me muevo entre la identidad de marca y el diseño de interfaces: el logo, el sistema visual y la pantalla donde una persona decide si se queda.</p></div>
+      <div><img class="thumb" src="img/mate_paquete.jpg" width="1200" height="1500" alt="Paquete de yerba Mate Club" loading="lazy"><p>Marcas, interfaces y piezas gráficas. Distintos formatos, una misma pregunta: ¿qué tiene que sentir la persona que lo ve?</p></div>
+      <div><p>Antes de dibujar, investigo: el rubro, la gente y lo que ya dice la competencia. Después busco la idea que solo esa marca podría tener.</p>
+        <ul class="lab"><li>identidad visual</li><li>diseño ux/ui</li><li>dirección de arte y gráfica</li></ul></div>
+    </div>
+    <div class="big-img">
+      <img src="img/mountains-wide.jpg" width="1600" height="600" alt="Cordillera en blanco y negro" loading="lazy">
+      <div class="quote"><h3 class="caps">El buen diseño se puede <em class="s">explicar.</em></h3><p>Y deja un poco de lugar para sorprender.</p></div>
+    </div>
+    <div class="hello">
+      <span class="lab">hola, blender</span>
+      <div>
+        <p>Les mando mi portfolio porque me interesa sumar diseño a un canal que vive de la conversación, la cultura y su comunidad.</p>
+        <p>Acá van tres marcas reales y dos proyectos de autora. En cada uno pueden entrar y ver el proyecto completo: qué pregunta respondía y por qué tomé cada decisión.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="works whitep" id="trabajos">
+  <div class="wrap">
+    <div class="sec-top">
+      <span class="lab">02 / trabajos seleccionados</span>
+      <div>
+        <h2 class="caps">Ideas, <em class="s">con forma.</em></h2>
+        <p>Identidad, UX/UI y gráfica. Entrá a cada proyecto para ver el caso completo y el porqué de cada decisión.</p>
+      </div>
+    </div>
+    <div class="grid">
+      <a class="work" href="#rommer"><div class="tile" style="--g:#ff9fc8;--fg:#141313"><span class="tl">01</span><span class="tr">tienda online<br>ux/ui</span><div class="ph"><img src="img/rommer-mobile.jpg" width="600" height="1298" alt="Tienda de Rommer en el celular" loading="lazy"></div><span class="big">Rommer<em>haircare con actitud</em></span></div><div class="wmeta"><h3>Rommer</h3><span class="k lab">ux/ui / 2026</span></div><ul class="tags"><li class="tag t-ux">ux/ui</li><li class="tag t-web">diseño web</li><li class="tag t-ecom">e-commerce</li></ul></a>
+      <a class="work" href="#rm"><div class="tile" style="--g:#1f1f21"><span class="tl">02</span><span class="tr">identidad<br>+ ux/ui</span><div class="ph"><img src="img/rm-mobile.jpg" width="600" height="1298" alt="Web de Constructora RM en el celular" loading="lazy"></div><span class="big">Constructora RM<em>construir confianza</em></span></div><div class="wmeta"><h3>Constructora RM</h3><span class="k lab">identidad + ux/ui / 2026</span></div><ul class="tags"><li class="tag t-ux">ux/ui</li><li class="tag t-web">diseño web</li></ul></a>
+      <a class="work" href="#mate"><div class="tile" style="--g:#c7a378"><img class="full" src="img/mate_paquete.jpg" width="1200" height="1500" alt="Paquete de yerba Mate Club" loading="lazy"><span class="shade"></span><span class="tl">03</span><span class="tr">identidad<br>+ packaging</span><span class="big">Mate Club<em>de la tierra colorada</em></span></div><div class="wmeta"><h3>Mate Club</h3><span class="k lab">identidad / 2026</span></div><ul class="tags"><li class="tag t-graf">diseño gráfico</li><li class="tag t-arte">dirección de arte</li></ul></a>
+      <a class="work lg" href="#molienda"><div class="tile" style="--g:#0f6b3a"><span class="tl">04</span><span class="tr">identidad<br>+ ux/ui</span><div class="ph"><img src="img/molienda-mobile.jpg" width="600" height="1298" alt="Web de Molienda en el celular" loading="lazy"></div><span class="big">Molienda<em>café, música y ciudad</em></span></div><div class="wmeta"><h3>Molienda</h3><span class="k lab">identidad + ux/ui / 2026</span></div><ul class="tags"><li class="tag t-ux">ux/ui</li><li class="tag t-web">diseño web</li><li class="tag t-arte">dirección de arte</li></ul></a>
+      <a class="work lg" href="#ruido"><div class="tile" style="--g:#f2efe7"><img class="full" src="img/ruido_afiche.jpg" width="1200" height="1500" alt="Afiche del festival Ruido Blanco" loading="lazy"><span class="shade"></span><span class="tl">05</span><span class="tr">gráfica<br>de evento</span><span class="big">Ruido Blanco<em>tres noches sin silencio</em></span></div><div class="wmeta"><h3>Ruido Blanco</h3><span class="k lab">gráfica / 2025</span></div><ul class="tags"><li class="tag t-graf">diseño gráfico</li><li class="tag t-arte">dirección de arte</li></ul></a>
+    </div>
+  </div>
+</section>
+
+<section class="services black" id="servicios">
+  <div class="wrap">
+    <span class="lab">03 / lo que hago</span>
+    <div class="deco" aria-hidden="true"><span class="dots"><i></i><i></i><i></i><i></i></span><span class="hatch"></span></div>
+    <div class="svc-head">
+      <p class="outline" aria-hidden="true">diseño</p>
+      <h2 class="caps">Una idea. <em class="s">muchas formas.</em></h2>
+    </div>
+    <ul class="svc" style="margin-top:48px">
+      <li><span class="lab">01</span><h3>Identidad de marca</h3><p>Concepto, logo, paleta, tipografías y un sistema que funciona igual en una bolsa de papel que en un ícono de 48 px.</p></li>
+      <li><span class="lab">02</span><h3>Diseño UX/UI</h3><p>Arquitectura de contenidos, wireframes, prototipos y la interfaz final. Que se entienda en el primer uso.</p></li>
+      <li><span class="lab">03</span><h3>Dirección de arte y gráfica</h3><p>Afiches, packaging y piezas para redes con concepto, textura y una voz propia.</p></li>
+    </ul>
+    <p class="also lab">también: implementación web en wordpress y html/css, cuando el proyecto lo necesita. <a class="devlink" href="https://ailurmz.github.io/" target="_blank" rel="noopener">mi otra faceta: portfolio de desarrolladora ↗</a></p>
+  </div>
+</section>
+
+<section class="process celeste">
+  <div class="wrap">
+    <span class="lab">04 / el proceso</span>
+    <h2 class="caps" style="margin-top:18px">Un poco de estructura. <em class="s">mucha posibilidad.</em></h2>
+    <div class="proc-img">
+      <img src="img/mountains-wide.jpg" width="1600" height="600" alt="Cordillera en blanco y negro" loading="lazy">
+      <div class="proc-card">
+        <div><h3>01 / Encontrar la pregunta.</h3><p>Entender el negocio, la gente y la parte del problema que vale la pena resolver.</p></div>
+        <div><h3>02 / Explorar sin miedo.</h3><p>Probar caminos, bocetar mucho y dejar lugar para lo inesperado.</p></div>
+        <div><h3>03 / Que todo cierre.</h3><p>Ajustar cada detalle hasta que la marca y la pantalla digan lo mismo.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="faq whitep">
+  <div class="wrap">
+    <div><span class="lab">05 / algunas respuestas</span><h2 class="caps">Antes de <em class="s">empezar.</em></h2></div>
+    <div>
+      <details><summary>¿Qué tipo de proyectos hacés?</summary><p>Identidades de marca, diseño de interfaces (webs, tiendas online, apps) y piezas gráficas: afiches, packaging y redes.</p></details>
+      <details><summary>¿Puedo ver los proyectos completos?</summary><p>Sí. Cada trabajo tiene su página con la pregunta que respondía, el porqué de cada decisión, las pantallas o piezas y el proceso.</p></details>
+      <details><summary>¿Son proyectos reales?</summary><p>Constructora RM y Rommer son clientes reales. Molienda es la plantilla Pro que diseñé para ALTO. Mate Club y Ruido Blanco son proyectos de autora: la marca es ficticia, el diseño es propio.</p></details>
+      <details><summary>¿También programás?</summary><p>Sí, puedo llevar mis diseños a WordPress o HTML/CSS. Pero mi foco es el diseño: la marca, la experiencia y la interfaz. Mi faceta de desarrolladora está en <a href="https://ailurmz.github.io/" target="_blank" rel="noopener">ailurmz.github.io</a>.</p></details>
+      <details><summary>¿Dónde trabajás?</summary><p>En Buenos Aires, desde ALTO, mi estudio de diseño web.</p></details>
+    </div>
+  </div>
+</section>
+</div>
+
+<main id="case" hidden></main>
+
+<section class="cta red" id="contacto">
+  <div class="wrap">
+    <div class="cta-top lab"><p>Para ideas con un punto de vista.<br>Para equipos que quieren hacer las cosas distinto.</p><p style="text-align:right">una charla es un buen comienzo.<br>identidad / ux·ui / gráfica</p></div>
+    <h2 class="caps">Hablemos.</h2>
+    <div class="contact-big">
+      <div><span class="lab">whatsapp / teléfono</span><a class="cbig" href="https://wa.me/5491140585229" target="_blank" rel="noopener">11 4058-5229</a><button class="copy lab" data-c="+54 9 11 4058-5229">copiar número</button></div>
+      <div><span class="lab">mail</span><span class="cbig">ailuramirezok@gmail.com</span><button class="copy lab" data-c="ailuramirezok@gmail.com">copiar mail</button></div>
+    </div>
+    <div class="cta-links lab">
+      <a href="https://wa.me/5491140585229" target="_blank" rel="noopener"><span>whatsapp</span><span>↗</span></a>
+      <a href="https://altoagencia.com/" target="_blank" rel="noopener"><span>alto estudio</span><span>↗</span></a>
+      <a href="https://ailurmz.github.io/" target="_blank" rel="noopener"><span>portfolio dev</span><span>↗</span></a>
+      <a href="https://github.com/ailurmz" target="_blank" rel="noopener"><span>github</span><span>↗</span></a>
+    </div>
+    <div class="foot lab"><span>Ailen Ramirez — diseño de marca e interfaces · Buenos Aires</span><span>ailuramirezok@gmail.com · 11 4058-5229</span></div>
+  </div>
+</section>
+
+<script>
+const CASES={
+rm:{n:"02",t:["Constructora","RM."],lede:"Identidad y web para una constructora familiar con más de 25 años de obras. Una marca que habla el idioma de un plano.",
+ meta:[["proyecto","Constructora RM"],["alcance","Identidad · UX/UI · web"],["año","2026"],["contexto","Cliente real"]],
+ hero:{type:"web",src:"img/rm-hero.jpg",url:"constructora rm — inicio",link:"https://palevioletred-pig-682645.hostingersite.com/"},
+ q:["¿Cómo se diseña"," la confianza?"],qp:["RM tenía 25 años de obras y ninguna marca. Nadie le compra una casa a un logo: le compra a una persona que cumple lo que promete.","El desafío era mostrar esa trayectoria y a la familia que está detrás, y ordenar tres disciplinas (dirección de obra, arquitectura y cálculo estructural) sin caer en la estética genérica de inmobiliaria."],
+ why:[["concepto","Hablar como un plano.","Cotas, escalas y coordenadas (34°S, esc. 1:50, fachada 14,20 m) dibujadas sobre las fotos. El idioma que un constructor usa todos los días, convertido en sistema gráfico."],
+      ["tipografía","Dos voces.","Una serif editorial con itálicas para lo emocional (“confianza”, “la llave”) y una monoespaciada para lo técnico. La marca suena humana y precisa a la vez."],
+      ["color","Un solo rojo.","Blanco, grafito y un rojo reservado para lo importante: el botón de consulta y la palabra clave. Si todo es rojo, nada lo es."],
+      ["fotografía","Obras, no renders.","Casas terminadas y backstage de obra. La foto real prueba lo que el texto promete."]],
+ sys:{h:["La marca,","en piezas."],sw:[["#ffffff","Blanco","Aire y orden, como una hoja de plano."],["#1d1d1f","Grafito","El color del lápiz y del texto técnico."],["#c8102e","Rojo RM","Solo para la acción y la palabra clave."],["#e9e6df","Hormigón","Fondo cálido de obra, sin frialdad."]],
+   specs:[["Construimos <i>confianza</i>","font-family:var(--serif);font-weight:400","Serif editorial","Títulos con itálica en la palabra emocional."],["FACHADA 14,20 m · ESC. 1:50","font-family:'JetBrains Mono',monospace;font-size:clamp(1rem,1.8vw,1.4rem);letter-spacing:.06em","Monoespaciada","Datos técnicos y cotas, como en un plano."]]},
+ phones:[["img/rm-mobile.jpg","portada","La promesa y el WhatsApp de Aníbal en la primera pantalla."],["img/rm-m1.jpg","quién está detrás","Aníbal con nombre y cara: se le compra a una persona."],["img/rm-m2.jpg","servicios","Tres disciplinas separadas, para que cada cliente encuentre la suya."],["img/rm-m4.jpg","proceso","Cuatro etapas con fotos reales: saber qué pasa baja la ansiedad."]],
+ gal:[["img/rm-s2.jpg","Quién está detrás: la familia y los asociados."],["img/rm-s3.jpg","Servicios ordenados por disciplina."],["img/rm-s0.jpg","Obras: cada casa abre su galería."],["img/rm-s1.jpg","De los cimientos a la llave."]],
+ steps:[["Relevamiento","Charlas con Aníbal, recorrida por obras y 25 años de fotos ordenadas."],["Concepto","“Construir confianza”, con el plano como lenguaje visual."],["Identidad","Monograma, tipografías, color y sistema de cotas."],["UX/UI","Ocho secciones en el orden en que decide un cliente, prototipadas para celular."],["Implementación","WordPress a medida, SEO base y WhatsApp directo."]],
+ note:""},
+rommer:{n:"01",t:["Rommer."],lede:"Tienda online para una marca argentina de cuidado capilar profesional. Diseño de experiencia e interfaz sobre una identidad existente.",
+ meta:[["proyecto","Rommer"],["alcance","UX/UI · tienda online"],["año","2026"],["contexto","Cliente real"]],
+ hero:{type:"web",src:"img/rommer-hero.jpg",url:"rommer — inicio",link:"https://indigo-salmon-114585.hostingersite.com/"},
+ note:"La identidad de marca de Rommer no es mía. Mi trabajo fue diseñar la experiencia de compra y la interfaz de la tienda a partir de esa identidad.",
+ q:["¿Cómo le vendés un shampoo"," a quien no sabe cuál usar?"],qp:["Casi nadie sabe la diferencia entre un shampoo ácido y uno de keratina. Una tienda que solo muestra productos obliga a elegir a ciegas, y el que duda no compra.","El desafío: guiar la compra como lo haría una peluquera, sin perder la actitud descontracturada de la marca (“haircare, but make it fun”)."],
+ why:[["arquitectura","Por necesidad, no por producto.","El catálogo se ordena por lo que le pasa al pelo: reparación, alisado, nutrición. La gente busca una solución, no un nombre."],
+      ["guía","Una rutina en 3 pasos.","Limpiá, Tratá, Protegé. Un orden que cualquiera entiende y que, de paso, suma productos al carrito."],
+      ["confianza","Antes y después.","Un comparador que se arrastra muestra resultados de salón. La prueba vale más que cualquier adjetivo."],
+      ["negocio","Lo que destraba la compra, a la vista.","Kits con 15% y 20% off, envío gratis desde $50.000 y cuotas en cada ficha. Nadie tiene que buscar el dato que lo convence."]],
+ sys:null,
+ phones:[["img/rommer-mobile.jpg","portada","La actitud de la marca primero: tipografía grande y la frase de la casa."],["img/rommer-m1.jpg","más vendidos","Cada ficha muestra beneficio, tamaño, precio y cuotas."],["img/rommer-m2.jpg","tu rutina","Los 3 pasos guían la compra según el pelo."],["img/rommer-m3.jpg","rommer pro","Un canal propio para peluquerías y distribuidores."]],
+ gal:[["img/rommer-s0.jpg","Carrusel de más vendidos."],["img/rommer-s1.jpg","La rutina en 3 pasos."],["img/rommer-s2.jpg","Rommer en tu salón."]],gal3:true,
+ steps:[["Leer la marca","Tipografía redondeada, stickers y el lema “haircare for hot girls”: la tienda tenía que sonar así."],["Research","Cómo compra alguien que no sabe de productos: dudas, miedos y qué lo frena."],["Arquitectura","Catálogo por necesidad y la rutina en 3 pasos como columna vertebral."],["UI","Fichas, kits, comparador y sección para salones, pensados primero en el celular."],["Implementación","Tienda con carrito, Mercado Pago en cuotas y mails automáticos."]]},
+molienda:{n:"04",t:["Molienda."],lede:"Marca y web para una cafetería de especialidad en Palermo. Hoy es la plantilla Pro que diseñé para ALTO.",
+ meta:[["proyecto","Molienda Coffee Club"],["alcance","Identidad · UX/UI"],["año","2026"],["contexto","Plantilla Pro de ALTO"]],
+ hero:{type:"web",src:"img/molienda-hero.jpg",url:"molienda — inicio",link:"https://altoagencia.com/wp-content/themes/alto/assets/demos/demo-molienda.html"},
+ note:"Molienda es una marca creada para la plantilla Pro de ALTO para cafeterías: identidad y web completas, adaptables a una cafetería real.",
+ q:["¿Puede una web sentirse"," como entrar al bar?"],qp:["Las cafeterías de especialidad tienen mucha personalidad en el local y casi nada en la web: un link a Instagram y una carta en PDF.","Quise una marca y una web que se sintieran como el lugar: el olor a café, el vinilo que suena y los afiches pegados del barrio."],
+ why:[["concepto","Café, música y ciudad.","Tres cosas que pasan en el local, convertidas en las secciones de la web: menú, música, cartelera."],
+      ["tipografía","Letrero y ticket.","Una display condensada como cartel de barrio, una grotesca cálida para leer y una mono para precios, como en un ticket."],
+      ["ilustración","Trazo grueso, hecho a mano.","Ilustraciones, fotos con trama y stickers de papel: la estética de los afiches del barrio."],
+      ["ux","La carta es un ticket.","Un formato que todos conocen: se lee rápido, tiene precios reales y no hace falta descargar nada."]],
+ sys:{h:["La marca,","en piezas."],sw:[["#0f6b3a","Verde","El toldo y el sello de la casa."],["#d4502a","Ladrillo","Afiches y llamados a la acción."],["#e8b84a","Mostaza","Sombra de los títulos, como tinta corrida."],["#ece3d4","Papel","Fondo de bolsa de café."],["#1e1a17","Café","Texto y trazo de la ilustración."]],
+   specs:[["MOLIENDA","font-family:'Big Shoulders Display',Impact,sans-serif;font-weight:800;letter-spacing:-.01em","Display condensada","El letrero de la fachada."],["Café, música y ciudad.","font-family:'Bricolage Grotesque',sans-serif;font-weight:700","Grotesca cálida","Textos con personalidad, fáciles de leer."],["$ 4.100 · flat white","font-family:'DM Mono',monospace;font-size:clamp(1.1rem,2vw,1.6rem)","Mono","Precios y horarios, como en un ticket."]]},
+ phones:[["img/molienda-mobile.jpg","portada","La frase de la marca y la ilustración en la primera pantalla."],["img/molienda-m1.jpg","menú","La carta como ticket, con filtros por categoría."],["img/molienda-m2.jpg","música","El vinilo de los viernes y la playlist."],["img/molienda-m3.jpg","cartelera","Los eventos de la semana como afiches pegados."]],
+ gal:[["img/molienda-s0.jpg","Menú."],["img/molienda-s1.jpg","Música."],["img/molienda-s2.jpg","Cartelera."]],gal3:true,
+ steps:[["Concepto","Una cafetería de barrio con vinilos los viernes. Resumido en “café, música y ciudad”."],["Identidad","Logotipo, paleta, tipografías, ilustraciones, ticket, sticker y vaso."],["Contenidos","Menú, música, cartelera, tienda y visitanos, con textos en la voz de la marca."],["UI","Ticket, disco, afiches y un cupón 2x1 que suma mails."],["Plantilla","Tema editable y guía paso a paso, adaptable a otra cafetería en 72 h."]]},
+mate:{n:"03",t:["Mate","Club."],lede:"Identidad para una yerba por suscripción que vuelve al origen: la tierra colorada de Misiones, el ka'a guaraní y el paquete de papel madera.",
+ meta:[["proyecto","Mate Club"],["alcance","Identidad · packaging · redes"],["año","2026"],["contexto","Proyecto de autora"]],
+ hero:{type:"print",src:"img/mate_paquete.jpg",w:1200,h:1500},
+ note:"Proyecto de autora: la marca es ficticia, el diseño es propio.",
+ q:["¿Puede una yerba tener"," olor a tierra colorada?"],qp:["Las yerbas nuevas se parecen todas: fondo liso, foto de un mate y tipografía de app. La yerba tiene una historia mucho más rica.","Crece en la selva paranaense, los guaraníes la llamaban ka'a, se seca a fuego y viaja en bolsas de papel. Quise una marca que se sintiera de ahí y no de una oficina."],
+ why:[["material","Grabado y papel madera.","El linóleo y el kraft son las técnicas de las etiquetas de almacén: se sienten hechos a mano, como el ritual de cebar."],
+      ["color","Tres tintas del origen.","Verde de la hoja, rojo de la tierra colorada y marrón tostado. Nada que no exista en un yerbal."],
+      ["tipografía","Curvas suaves, datos firmes.","Una serif blanda y cálida para la voz de la marca y una condensada en mayúsculas para la información del paquete."],
+      ["voz","Hablar como en la ronda.","“Matear es un deporte”, “el agua no hierve, nunca”, “la ronda no se apura”: reglas que todos conocen, dichas con humor."]],
+ sys:{h:["La marca,","en piezas."],sw:[["#324f2c","Yerba","La hoja del ilex, en grabado."],["#ab422b","Tierra colorada","El suelo de Misiones."],["#241c16","Tostado","Texto, como tinta de sello."],["#c7a378","Kraft","La bolsa de papel de siempre."]],
+   specs:[["Mate Club","font-family:'Fraunces',serif;font-variation-settings:'SOFT' 100,'WONK' 1;font-weight:900;letter-spacing:-.02em","Serif suave","La voz de la marca: cálida y con carácter."],["YERBA MATE ELABORADA CON PALO","font-family:var(--sans);font-stretch:70%;font-weight:800;letter-spacing:.12em;font-size:clamp(1rem,1.8vw,1.4rem)","Condensada","Información de envase, clara y firme."]]},
+ pieces:[["img/mate_paquete.jpg",1200,1500,"Paquete de 500 g sobre papel madera."],["img/mate_afiche.jpg",1200,1500,"Afiche “ka'a”, serie Origen 01/03."],["img/mate_redes.jpg",1200,1500,"Grilla de lanzamiento: 9 posteos."]],
+ steps:[["Investigación","Origen y vocabulario: ka'a, barbacuá, estacionamiento y la ronda como ritual."],["Grabado","La hoja de ilex paraguariensis, tallada como un taco de linóleo."],["Sistema","Tres tintas, dos tipografías y una voz con humor."],["Separación","Cada pieza en tres originales, uno por tinta, como para imprimir."],["Piezas","Paquete, afiche de la serie Origen y grilla de redes."]]},
+ruido:{n:"05",t:["Ruido","Blanco."],lede:"Gráfica para un festival independiente. La idea sale del nombre: las letras están hechas de estática de tele, y “blanco” es el hueco que queda en el ruido.",
+ meta:[["proyecto","Ruido Blanco Vol. 03"],["alcance","Afiche · story · entrada"],["año","2025"],["contexto","Proyecto de autora"]],
+ hero:{type:"print",src:"img/ruido_afiche.jpg",w:1200,h:1500},
+ note:"Proyecto de autora: el festival y las bandas son ficticios, el diseño es propio.",
+ q:["¿Cómo se dibuja"," el ruido?"],qp:["Un festival independiente no tiene presupuesto para pauta: su afiche tiene que funcionar pegado en un poste y como posteo en el celular.","El nombre ya traía la idea. El ruido blanco es la estática de una tele sin señal. Lo tomé literal."],
+ why:[["concepto","Las letras son ruido.","RUIDO se escribe con estática; BLANCO se lee porque falta. El nombre se vuelve imagen."],
+      ["técnica","Risografía a dos tintas.","Azul y rojo con el registro corrido: la estética barata y honesta de la escena independiente."],
+      ["tipografía","Ancha y angosta.","Expandida para el nombre, condensada para que entren cinco bandas sin achicar el cuerpo."],
+      ["calle","Pensado para pegarse.","El afiche se dobla en cuatro y se pega con cinta. La entrada tiene talón numerado y sello."]],
+ sys:{h:["La gráfica,","en piezas."],sw:[["#2c50a0","Azul riso","Estática, nombre y line-up."],["#ec4c4a","Rojo riso","Lo dibujado a mano: onda, fecha y sello."],["#f2efe7","Papel","El blanco del ruido blanco."]],
+   specs:[["RUIDO","font-family:var(--sans);font-stretch:125%;font-weight:900;letter-spacing:-.04em","Grotesca expandida","El nombre, con todo el ancho."],["LAS ANTENAS · MODO AVIÓN","font-family:var(--sans);font-stretch:62%;font-weight:900;font-size:clamp(1.4rem,2.6vw,2.1rem)","Grotesca condensada","Line-up que entra sin achicar."]]},
+ pieces:[["img/ruido_afiche.jpg",1200,1500,"Afiche, doblado y pegado con cinta."],["img/ruido_story.jpg",900,1600,"Story para la semana del festival."],["img/ruido_entrada.jpg",1400,602,"Entrada con talón numerado y sello ADENTRO.","wide"]],
+ steps:[["Concepto","El nombre como imagen: ruido que forma letras y un blanco que se lee por ausencia."],["Tipografía","Expandida y condensada, de la misma familia."],["Estática","Letras rellenas de ruido de píxel y BLANCO calado en una franja."],["Mano","Onda sonora, subrayados y sello dibujados en la segunda tinta."],["Calle","Afiche, story y entrada: la misma voz en tres soportes."]]}
+};
+const TAGN={"brand": "branding", "ux": "ux/ui", "web": "diseño web", "ecom": "e-commerce", "pack": "packaging", "graf": "diseño gráfico", "redes": "redes sociales", "arte": "dirección de arte"};
+const CTAGS={"rommer": ["ux", "web", "ecom"], "rm": ["ux", "web"], "mate": ["graf", "arte"], "molienda": ["ux", "web", "arte"], "ruido": ["graf", "arte"]};
+const ORDER=["rommer","rm","mate","molienda","ruido"];
+const esc=s=>String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+
+function render(id){
+  const c=CASES[id];const nx=ORDER[(ORDER.indexOf(id)+1)%ORDER.length];
+  const hero=c.hero.type==="web"
+    ?`<figure class="frame" style="margin:0"><div class="bar"><i></i><i></i><i></i><span>${esc(c.hero.url)}</span></div><img src="${c.hero.src}" width="1200" height="750" alt="Portada de ${esc(c.meta[0][1])}"></figure>`
+    :`<img class="print" src="${c.hero.src}" width="${c.hero.w}" height="${c.hero.h}" alt="Pieza principal de ${esc(c.meta[0][1])}" style="width:min(640px,100%);margin-inline:auto">`;
+  const sys=c.sys?`<section class="sys celeste"><div class="wrap"><div class="sys-grid"><div><span class="lab">03 / el sistema</span><h2 class="caps">${esc(c.sys.h[0])} <em class="s">${esc(c.sys.h[1])}</em></h2></div><div>
+    <div class="swatches">${c.sys.sw.map(s=>`<div class="sw"><i style="background:${s[0]}"></i><b>${esc(s[1])}</b><span>${esc(s[2])}</span></div>`).join("")}</div>
+    <div class="specs">${c.sys.specs.map(s=>`<div class="spec"><div class="s" style="${s[1]}">${s[0]}</div><p><b>${esc(s[2])}</b>${esc(s[3])}</p></div>`).join("")}</div></div></div></div></section>`:"";
+  const phones=c.phones?`<section class="screens whitep"><div class="wrap"><span class="lab">${c.sys?"04":"03"} / la experiencia</span><h2 class="caps" style="font-size:clamp(2rem,4.2vw,3.8rem);color:var(--red);margin-top:18px">Pantalla por pantalla, <em class="s">el porqué.</em></h2>
+    <div class="phones">${c.phones.map(p=>`<div class="phone"><div class="ph"><img src="${p[0]}" width="600" height="1298" alt="Pantalla de celular: ${esc(p[1])}" loading="lazy"></div><b>${esc(p[1])}</b><p>${esc(p[2])}</p></div>`).join("")}</div></div></section>
+    <section class="gal whitep"><div class="wrap"><div class="gal-grid${c.gal3?" three":""}">${c.gal.map(g=>`<figure class="frame"><div class="bar"><i></i><i></i><i></i></div><img src="${g[0]}" width="1200" height="750" alt="${esc(g[1])}" loading="lazy"><figcaption style="padding:0 12px 10px">${esc(g[1])}</figcaption></figure>`).join("")}</div></div></section>`:"";
+  const pieces=c.pieces?`<section class="screens whitep"><div class="wrap"><span class="lab">04 / las piezas</span><h2 class="caps" style="font-size:clamp(2rem,4.2vw,3.8rem);color:var(--red);margin-top:18px">Una idea, <em class="s">en cada soporte.</em></h2>
+    <div class="gal-grid${c.pieces.length===3&&!c.pieces[2][4]?" three":""}" style="align-items:start">${c.pieces.map(p=>`<figure class="${p[4]||""}"><img class="print" src="${p[0]}" width="${p[1]}" height="${p[2]}" alt="${esc(p[3])}" loading="lazy"><figcaption>${esc(p[3])}</figcaption></figure>`).join("")}</div></div></section>`:"";
+  const link=c.hero.link?`<a class="ulink" href="${c.hero.link}" target="_blank" rel="noopener">ver la web ↗</a>`:"";
+  document.getElementById("case").innerHTML=`
+  <section class="c-head"><div class="wrap">
+    <a class="ulink back" href="#trabajos">← volver a trabajos</a>
+    <div class="c-title"><h1 class="caps">${c.t.map(esc).join("<br>")}</h1><div><p>${esc(c.lede)}</p><div style="margin-top:18px">${link}</div></div></div>
+    <div class="c-meta lab">${c.meta.map(m=>`<div>${esc(m[0])}<b>${esc(m[1])}</b></div>`).join("")}</div>
+    <ul class="tags c-tags">${CTAGS[id].map(k=>`<li class="tag t-${k}">${TAGN[k]}</li>`).join("")}</ul>
+    ${c.note?`<p class="c-note">${esc(c.note)}</p>`:""}
+    <div class="c-hero">${hero}</div>
+  </div></section>
+  <section class="q"><div class="wrap"><div><span class="lab">01 / la pregunta</span><h2 class="caps">${esc(c.q[0])}<em class="s" style="display:block">${esc(c.q[1])}</em></h2></div><div style="padding-top:34px">${c.qp.map(p=>`<p>${esc(p)}</p>`).join("")}</div></div></section>
+  <section class="why red"><div class="wrap"><span class="lab">02 / el porqué</span><h2 class="caps">Cada decisión, <em class="s">con razón.</em></h2>
+    <div class="why-grid">${c.why.map((w,i)=>`<div><span class="lab">0${i+1} / ${esc(w[0])}</span><h3>${esc(w[1])}</h3><p>${esc(w[2])}</p></div>`).join("")}</div></div></section>
+  ${sys}${phones}${pieces}
+  <section class="steps"><div class="wrap"><span class="lab">el proceso</span><ol>${c.steps.map(s=>`<li><b>${esc(s[0])}</b><p>${esc(s[1])}</p></li>`).join("")}</ol></div></section>
+  <section class="next black"><div class="wrap"><div><span class="lab">siguiente proyecto</span><a class="big caps" href="#${nx}">${CASES[nx].t.map(esc).join(" ")} →</a></div><a class="ulink" href="#trabajos">ver todos</a></div></section>`;
+}
+
+const home=document.getElementById("home"),caseEl=document.getElementById("case");
+function route(){
+  const h=location.hash.slice(1);
+  if(CASES[h]){render(h);home.hidden=true;caseEl.hidden=false;window.scrollTo(0,0);document.title=CASES[h].t.join(" ").replace(/\.$/,"")+" — Portfolio de Ailen Ramirez";}
+  else{const wasCase=!caseEl.hidden;caseEl.hidden=true;home.hidden=false;document.title="Portfolio de Ailen Ramirez";
+    if(h){const t=document.getElementById(h);if(t){if(wasCase){t.scrollIntoView({behavior:"auto"});}}}
+    else if(wasCase)window.scrollTo(0,0);}
+}
+window.addEventListener("hashchange",route);route();
+document.querySelectorAll(".copy").forEach(b=>b.addEventListener("click",()=>{
+  const t=b.dataset.c,orig=b.textContent;
+  const ok=()=>{b.textContent="copiado ✓";setTimeout(()=>b.textContent=orig,1800);};
+  const fb=()=>{const el=b.previousElementSibling;const r=document.createRange();r.selectNodeContents(el);const sel=getSelection();sel.removeAllRanges();sel.addRange(r);b.textContent="seleccionado";setTimeout(()=>b.textContent=orig,1800);};
+  try{navigator.clipboard.writeText(t).then(ok,fb);}catch(e){fb();}
+}));
+</script>
+
+</body>
+</html>
